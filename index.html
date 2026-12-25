@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="DayPack beverage storefront and protein concept collection.">
+<title>DayPack — Find your daily flavour</title>
+<link rel="stylesheet" href="styles.css">
+<script src="catalog.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body data-mode="demo">
+<a class="skip" href="#shop">Skip to shop</a>
+<div class="announcement"><span>DAYPACK STORE</span><span>DayPack Protein Store</span><span>Free delivery estimate on ₹999+</span></div>
+<header class="header">
+<div class="nav-shell">
+<a class="logo" href="#home"><span class="brand">DAYPACK<span class="brand-dot">.</span></span><small>YOUR DAY. YOUR PACK.</small></a>
+<nav aria-label="Main navigation" class="nav-links"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#personalize">Customize</a><a href="#benefits">Benefits</a><a class="eco-nav" href="#recreate">ReCreate &amp; Earn</a><a href="#about">About</a></nav>
+<div class="nav-actions"><button class="plain account-btn" id="account" type="button"><span class="person-icon" aria-hidden="true"></span><span id="account-label">Login</span></button><button class="bag-btn" id="open-cart" type="button"><span class="bag-icon" aria-hidden="true"></span>Cart <span id="count" class="count">0</span></button></div>
+</div>
+</header>
+<main id="home">
+<section class="hero shell" aria-labelledby="hero-title" id="hero-carousel">
+<div class="hero-copy">
+<div class="overline"><span></span> <span id="hero-kicker">DAYPACK PROTEIN COLLECTION</span></div>
+<h1 id="hero-title">Grab your<br><em>kind</em> of day.</h1>
+<p id="hero-description">Twenty vibrant flavours, from bright sparkling waters to smooth protein drink concepts. Discover your favourites, mix a pack and make every sip your own.</p>
+<div class="hero-actions"><a class="btn red" href="#shop">Shop now</a><button class="btn outline" data-filter-link="protein">Explore protein</button></div>
+<div class="hero-notes"><span>20 flavours</span><span>4, 6 or 12-can packs</span></div>
+<a href="#personalize" class="hero-scroll"><span aria-hidden="true">↓</span> Discover your perfect mix</a>
+</div>
+<div class="hero-visual motion-hero" id="hero-visual">
+<div class="hero-photo-frame" id="hero-photo-frame"><img id="hero-photo" src="assets/hero-hold.png" alt="Hand holding a chilled orange DayPack protein packaging concept" width="1536" height="1024" fetchpriority="high"></div>
+<div class="hero-glow" aria-hidden="true"></div>
+<div class="hero-image-label"><strong id="hero-photo-label">A new take on refreshment.</strong><small id="hero-photo-subtitle">Protein packaging concept</small></div>
+<div class="hero-slider" aria-label="Featured collections"><button type="button" class="hero-nav" id="hero-prev" aria-label="Previous slide">‹</button><div class="hero-dots"><button type="button" class="hero-dot active" data-hero-slide="0" aria-label="Hand-held protein concept" aria-pressed="true"></button><button type="button" class="hero-dot" data-hero-slide="1" aria-label="Original sparkling collection" aria-pressed="false"></button><button type="button" class="hero-dot" data-hero-slide="2" aria-label="New flavour collection" aria-pressed="false"></button></div><button type="button" class="hero-nav" id="hero-next" aria-label="Next slide">›</button><button type="button" class="hero-pause" id="hero-pause" aria-label="Pause slideshow">Ⅱ</button></div>
+</div>
+</section>
+<div class="promise"><div class="shell promise-inner"><div><span class="promise-symbol">✳</span> Personalized flavour finder</div><div><span class="promise-symbol">◈</span> Custom drink packs</div><div><span class="promise-symbol">↻</span> Saved delivery details</div><div><span class="promise-symbol">₹</span> Coupons & checkout</div></div></div>
+<section class="personalize shell" id="personalize">
+<div class="section-heading"><div><p class="eyebrow">MAKE IT YOURS</p><h2>Find it. Mix it. Make it yours.</h2><p>Choose drinks that fit your taste and budget, then build your own pack.</p></div></div>
+<div class="personalize-grid">
+<article class="feature-panel finder-panel"><div class="feature-copy"><span class="feature-kicker">SMART FLAVOUR FINDER</span><h3>Not sure what to try?</h3><p>Choose your favourite taste, drink type and price range. Get a shortlist with a reason for every match.</p><button class="btn" id="open-finder">Find my flavours</button></div><div class="feature-art finder-art" aria-hidden="true"><span class="flavour-chip">Citrus</span><span class="flavour-chip berry">Berry</span><span class="flavour-chip tropical">Tropical</span><span class="flavour-chip sweet">Dessert</span></div></article>
+<article class="feature-panel pack-panel"><div class="feature-copy"><span class="feature-kicker">BUILD YOUR OWN PACK</span><h3>Your mix. Your pack.</h3><p>Fill a 4, 6 or 12-can box with any flavours. Set a budget, mix the range and see the total update.</p><button class="btn red" id="open-builder">Build my pack</button></div><div class="feature-art pack-art" aria-hidden="true"><div class="mini-can lime"></div><div class="mini-can orange"></div><div class="mini-can berry"></div><div class="mini-can mango"></div><span>4 / 6 / 12</span></div></article>
+</div></section>
+
+<section class="recreate shell" id="recreate" aria-labelledby="recreate-title">
+<div class="eco-hero">
+  <div class="eco-copy"><p class="eyebrow">DAYPACK RECREATE</p><h2 id="recreate-title">Your empty cans.<br><em>A new beginning.</em></h2><p>Make something creative with your used DayPack cans, share a photo and earn rewards on your next order. Give your cans a second life.</p><div class="eco-actions"><button class="btn eco-btn" id="eco-start">Submit your creation</button><button class="btn outline" id="eco-rewards">My rewards</button></div></div>
+  <figure class="eco-photo"><img src="assets/recreate-craft.png" alt="Example of a handmade can robot and succulent planters" loading="lazy"><figcaption>Upcycling inspiration</figcaption></figure>
+</div>
+<div class="eco-steps">
+  <article><span class="eco-step-icon">↻</span><div><h3>Collect &amp; create</h3><p>Reuse at least 5 cans from your delivered orders. Make a planter, art piece or desk decoration.</p></div></article>
+  <article><span class="eco-step-icon">✦</span><div><h3>Share &amp; get scored</h3><p>Upload a photo. Your design is scored out of 100 and reviewed by our team.</p></div></article>
+  <article><span class="eco-step-icon">₹</span><div><h3>Unlock your reward</h3><p>Earn a personal one-use coupon, valid for 30 days, based on your cans and approved score.</p></div></article>
+</div>
+<div class="eco-tier-panel"><div><p class="eyebrow">YOUR RECREATE REWARDS</p><h3>Small steps, bigger rewards.</h3><p>Select any reward to see how to unlock it. The highest qualifying tier is awarded after review.</p></div>
+<div class="eco-tiers" aria-label="Select a ReCreate reward to explore">
+  <button type="button" class="eco-tier-card" data-eco-tier="free" aria-pressed="false"><span>5+ cans · 60+ score</span><strong>Buy 5, Get 1</strong><small>Lowest-priced can free in a cart of 6 or more.</small><span class="eco-tier-state">View reward →</span></button>
+  <button type="button" class="eco-tier-card" data-eco-tier="20" aria-pressed="false"><span>10+ cans · 70+ score</span><strong>20% OFF</strong><small>Up to ₹150</small><span class="eco-tier-state">View reward →</span></button>
+  <button type="button" class="eco-tier-card" data-eco-tier="25" aria-pressed="false"><span>10+ cans · 85+ score</span><strong>25% OFF</strong><small>Up to ₹200</small><span class="eco-tier-state">View reward →</span></button>
+  <button type="button" class="eco-tier-card" data-eco-tier="30" aria-pressed="false"><span>15+ cans · 85+ score</span><strong>30% OFF</strong><small>Up to ₹250</small><span class="eco-tier-state">View reward →</span></button>
+  <button type="button" class="eco-tier-card" data-eco-tier="50" aria-pressed="false"><span>20+ cans · 90+ score</span><strong>50% OFF</strong><small>Up to ₹350</small><span class="eco-tier-state">View reward →</span></button>
+</div><div class="eco-tier-detail" id="eco-tier-detail" aria-live="polite" hidden></div><p class="eco-note">Percentage coupons: minimum cart subtotal ₹499. Coupons cannot be combined. Clean cans and avoid sharp edges.</p></div>
+<div class="welcome-offer-banner"><div><p class="eyebrow">FIRST ORDER OFFER</p><h3>Buy 5 cans, get 1 free.</h3><p>New customers: pick any 6 cans. Pay for 5 and get the lowest-priced can free. No craft submission required.</p></div><button class="btn eco-btn" type="button" data-welcome-info>Explore welcome offer</button></div>
+<div class="eco-account" id="eco-account" aria-live="polite"><p>Loading your ReCreate account…</p></div>
+<div class="eco-gallery-heading"><div><p class="eyebrow">COMMUNITY CREATIONS</p><h3>Look what a can can become.</h3></div><button class="btn outline" id="eco-refresh">Refresh gallery</button></div>
+<div class="eco-gallery" id="eco-gallery"><p class="eco-note">Approved, shared creations will appear here.</p></div>
+<div class="eco-leaderboard" id="eco-leaderboard" hidden></div>
+</section>
+
+<section class="catalog shell" id="shop">
+<div class="section-heading"><div><p class="eyebrow">THE DAYPACK COLLECTION</p><h2>Find your flavour.</h2><p>Four original sparkling flavours and sixteen protein drink concepts. Explore each can’s taste, pairing and ingredient notes.</p></div><div class="search-wrap"><label class="sr-only" for="search">Search products</label><span aria-hidden="true">⌕</span><input type="search" id="search" placeholder="Search a flavour..." autocomplete="off"></div></div>
+<div class="catalog-controls"><div class="filters" aria-label="Product categories"><button class="filter active" data-filter="all" aria-pressed="true">All drinks <span>20</span></button><button class="filter" data-filter="sparkling" aria-pressed="false">Sparkling water <span>4</span></button><button class="filter" data-filter="protein" aria-pressed="false">Protein concepts <span>16</span></button></div><label class="sort">Sort by <select id="sort"><option value="featured">Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="name">Name A–Z</option></select></label></div>
+<p class="result-count" id="result-count" aria-live="polite"></p>
+<div class="product-grid" id="products"></div>
+<div id="empty-results" class="empty" hidden><h3>No drinks found</h3><p>Try another flavour or clear your filters.</p><button class="btn" id="reset-filters">Show all drinks</button></div>
+</section>
+<section class="benefits" id="benefits">
+<div class="shell"><div class="section-heading"><div><p class="eyebrow">KNOW YOUR DRINK</p><h2>Good to know.</h2><p>Choose your drinks with confidence. Flavours and protein are not the same thing.</p></div></div>
+<div class="benefit-grid">
+<article class="benefit-card"><span class="benefit-number">01</span><h3>Everyday refreshment</h3><p>Sparkling water contributes fluid to your day. Citrus and fruit-inspired flavours offer a different drinking experience without assuming that the water contains fruit nutrients.</p></article>
+<article class="benefit-card"><span class="benefit-number">02</span><h3>Why protein matters</h3><p>Dietary protein provides amino acids used to build and maintain body tissues, including muscles, and to repair cells.</p><a href="https://medlineplus.gov/ency/article/002467.htm" target="_blank" rel="noopener noreferrer">Read about dietary protein ↗</a></article>
+<article class="benefit-card"><span class="benefit-number">03</span><h3>Check the real label</h3><p>The new protein drinks are design concepts, not tested formulas. Protein amount, sugars, calories, allergens and nutritional claims must be verified before sale.</p></article>
+</div>
+</div>
+</section>
+<section class="story shell" id="about"><div class="story-img"><img src="assets/mixed.jpg" alt="Original four DayPack sparkling water cans photographed on grass" width="1200" height="675" loading="lazy"></div><div class="story-copy"><p class="eyebrow">THE DAYPACK IDEA</p><h2>Made for your everyday moments.</h2><p>From the citrus brightness of Lemon Lime to the tropical character of Mango, DayPack brings colour and variety to refreshment. Our new mock protein collection explores flavours for a future ready-to-drink range.</p><a class="btn" href="#shop">Explore the collection →</a></div></section>
+</main>
+<footer><div class="shell footer-grid"><div><a class="logo footer-logo" href="#home"><span class="brand">DAYPACK.</span><small>YOUR DAY. YOUR PACK.</small></a><p>An MCA e-commerce project by Aman Singh.<br>Inspired by the original DayPack Figma layout.</p></div><div><h3>Explore</h3><a href="#shop">All drinks</a><a href="#personalize">Customize your pack</a><a href="#benefits">Drink benefits</a><a href="#recreate">ReCreate &amp; Earn</a><a href="#about">About DayPack</a></div><div><h3>My account</h3><button class="footer-button" id="footer-login">Login / register</button><button class="footer-button" id="footer-cart">Shopping cart</button><button class="footer-button" id="footer-orders">My orders</button></div><div><h3>Payments</h3><p>Paytm / UPI · Cash on delivery</p><p class="muted">Payment and dispatch services are not connected. This storefront records orders only.</p></div></div><div class="shell footer-bottom"><span>© DayPack Protein App</span><span>Designed & developed by Aman Singh</span></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="product-dialog" class="modal"><div class="dialog-head"><h2>Product details</h2><button class="close" data-close aria-label="Close product details">×</button></div><div id="product-detail"></div></dialog>
+<dialog id="cart-dialog" class="modal drawer"><div class="dialog-head"><div><p class="eyebrow">YOUR BAG</p><h2>Shopping cart</h2></div><button class="close" data-close aria-label="Close cart">×</button></div><div id="cart-items" class="cart-items"></div><div class="cart-bottom"><div id="welcome-cart" class="welcome-cart" aria-live="polite"><strong>First order · Buy 5, Get 1 free</strong><p id="welcome-message">Sign in to check eligibility.</p><button type="button" class="btn outline" id="welcome-use" hidden>Use welcome offer</button></div><div class="coupon-panel"><h3>Have a coupon?</h3><form id="coupon-form" class="coupon-form"><label class="sr-only" for="coupon-input">Coupon code</label><input id="coupon-input" maxlength="24" placeholder="Enter coupon code" autocomplete="off"><button class="btn outline" type="submit">Apply</button></form><div class="coupon-offers"><button type="button" data-coupon="DAYPACK10"><b>DAYPACK10</b> · 10% off (₹499+)</button><button type="button" data-coupon="MIX50"><b>MIX50</b> · ₹50 off (₹799+)</button></div><button class="remove eco-cart-link" type="button" data-eco-dashboard>View my ReCreate rewards</button><p class="fine coupon-status" id="coupon-status" aria-live="polite"></p><button class="remove" id="remove-coupon" hidden>Remove coupon</button></div><div class="total-line"><span>Subtotal</span><strong id="subtotal">₹0</strong></div><div class="total-line saving-line"><span id="cart-discount-label">Coupon discount</span><strong id="discount">₹0</strong></div><div class="total-line"><span>Delivery estimate</span><span id="delivery">₹0</span></div><div class="total-line total-final"><span>Total</span><strong id="total">₹0</strong></div><button class="btn red full" id="checkout">Proceed to checkout</button><p class="fine">Concept prices; no online payment is collected.</p></div></dialog>
+<dialog id="account-dialog" class="modal"><div class="dialog-head"><h2 id="account-title">Welcome to DayPack</h2><button class="close" data-close aria-label="Close account">×</button></div><div id="account-content"></div></dialog>
+<dialog id="checkout-dialog" class="modal"><div class="dialog-head"><h2>Checkout</h2><button class="close" data-close aria-label="Close checkout">×</button></div><p class="notice">Your order will be recorded here. Payment and shipping services are not connected; use fictional delivery details.</p><form id="checkout-form">
+<h3 class="checkout-heading">Delivery details</h3><div class="form-grid">
+<label>Recipient name<input name="recipient" required minlength="2" maxlength="80" autocomplete="off" placeholder="Full name"></label>
+<label>Mobile number (+91)<input name="phone" required pattern="[0-9]{10}" maxlength="10" inputmode="numeric" autocomplete="off" placeholder="9999999999"></label>
+<label class="span-two">House / flat / street address<input name="address" required maxlength="250" autocomplete="off" placeholder="123 Example Street"></label>
+<label>City<input name="city" required maxlength="80" placeholder="Raipur"></label><label>State<input name="state" required maxlength="80" placeholder="Chhattisgarh"></label>
+<label>PIN code<input name="pin" required pattern="[0-9]{6}" maxlength="6" inputmode="numeric" placeholder="492001"></label><label>Landmark (optional)<input name="landmark" maxlength="120" placeholder="Near example park"></label>
+</div><label class="save-check"><input type="checkbox" name="save_address"> Save this address and mobile for next time</label>
+<fieldset><legend>Payment method</legend><label class="payment"><input type="radio" name="payment" value="paytm" required><span><strong>Paytm / UPI</strong><small>Online payment unavailable · Order saved unpaid</small></span><span class="pay-mark">Paytm</span></label><label class="payment"><input type="radio" name="payment" value="cod" required checked><span><strong>Cash on delivery</strong><small>Payment due if delivery is arranged</small></span></label></fieldset>
+<div class="checkout-summary"><div class="total-line"><span>Subtotal</span><strong id="checkout-subtotal"></strong></div><div class="total-line saving-line"><span id="checkout-coupon-label">Coupon discount</span><strong id="checkout-discount"></strong></div><div class="total-line"><span>Delivery estimate</span><strong id="checkout-shipping"></strong></div><div class="total-line total-final"><span>Order total</span><strong id="checkout-total"></strong></div></div>
+<button class="btn red full" type="submit" id="place-order">Place order</button><p class="form-error" id="checkout-error" role="alert"></p></form></dialog>
+<dialog id="finder-dialog" class="modal wider"><div class="dialog-head"><div><p class="eyebrow">SMART FLAVOUR FINDER</p><h2>Match your taste</h2></div><button class="close" data-close aria-label="Close flavour finder">×</button></div>
+<form id="finder-form" class="form-grid">
+<label>Taste preference<select name="taste" id="finder-taste"><option value="any">Surprise me</option><option value="citrus">Citrus & tangy</option><option value="berry">Berry & fruity</option><option value="tropical">Tropical & juicy</option><option value="dessert">Rich & creamy-style</option></select></label>
+<label>Drink type<select name="category"><option value="all">Any collection</option><option value="sparkling">Sparkling water</option><option value="protein">Protein concepts</option></select></label>
+<label class="span-two">Maximum price per can<select name="budget"><option value="249">Up to ₹249</option><option value="219">Up to ₹219</option><option value="199">Up to ₹199</option><option value="149">Up to ₹149</option></select></label>
+<button class="btn red full span-two" type="submit">Show matching flavours</button></form>
+<div id="finder-results" aria-live="polite"></div><p class="fine">Recommendations use flavour, collection and price rules. Not medical or nutritional advice.</p></dialog>
+<dialog id="builder-dialog" class="modal wider"><div class="dialog-head"><div><p class="eyebrow">BUILD YOUR OWN PACK</p><h2>Mix your favourites</h2></div><button class="close" data-close aria-label="Close pack builder">×</button></div>
+<div class="pack-config"><label>Pack size<select id="pack-size"><option value="4">4 cans</option><option value="6">6 cans</option><option value="12">12 cans</option></select></label><label>Maximum pack budget (optional)<input type="number" id="pack-budget" min="1" max="10000" placeholder="e.g. 1000"></label></div>
+<div class="pack-progress"><strong id="pack-count">0 / 4 cans selected</strong><span id="pack-remaining"></span><progress id="pack-progress" value="0" max="4"></progress></div>
+<div id="pack-products" class="pack-products"></div>
+<div class="pack-summary"><div><p class="fine" id="pack-message" aria-live="polite"></p><strong id="pack-total">₹0</strong><small>Pack price before delivery and coupons</small></div><button class="btn outline" id="pack-reset">Clear</button><button class="btn red" id="pack-add" disabled>Add pack to cart</button></div></dialog>
+<dialog id="success-dialog" class="modal success-dialog"><div class="dialog-head"><h2>Order receipt</h2><button class="close" data-close aria-label="Close order receipt">×</button></div><div class="success-top"><div class="success-check" aria-hidden="true">✓</div><h2>Order saved!</h2><p>Thank you for shopping with DayPack Protein App.</p></div><div id="success-details" class="success-details"></div><p class="notice receipt-notice" id="success-payment-note"></p><div class="success-actions"><button class="btn red full" data-start-shop>Continue shopping</button><button class="btn outline full" data-view-orders>View my orders</button></div><p class="success-footer">Your day. Your pack.</p></dialog>
+<dialog id="orders-dialog" class="modal"><div class="dialog-head"><h2>My orders</h2><button class="close" data-close aria-label="Close orders">×</button></div><div id="orders-content"></div></dialog>
+
+<dialog id="eco-dialog" class="modal wider">
+<div class="dialog-head"><div><p class="eyebrow">DAYPACK RECREATE</p><h2>Share your creation</h2></div><button class="close" data-close aria-label="Close ReCreate submission">×</button></div>
+<p class="notice" id="eco-eligible"></p>
+<form id="eco-form" enctype="multipart/form-data">
+<div class="eco-form-grid"><div class="eco-upload-wrap"><label for="eco-file" class="eco-upload"><img id="eco-preview" alt="Your photo preview" hidden><span id="eco-upload-placeholder"><strong>＋ Upload craft photo</strong><small>JPG, PNG or WebP · Max 5 MB</small></span></label><input id="eco-file" name="photo" type="file" accept="image/jpeg,image/png,image/webp" required></div>
+<div class="eco-form-fields"><label>Creation name<input name="title" maxlength="80" minlength="2" required placeholder="e.g. My can robot"></label><label>Number of reused cans<input name="cans" type="number" min="5" max="100" required></label><label>How did you make it?<textarea name="description" minlength="5" maxlength="500" rows="4" required placeholder="Tell us what you reused and how you made it."></textarea></label></div></div>
+<label class="eco-check"><input name="original" type="checkbox" required> This is my own creation using cans from my delivered DayPack orders.</label>
+<label class="eco-check"><input name="gallery_consent" type="checkbox"> Share my photo and creation name in the public gallery and monthly leaderboard after approval.</label>
+<label class="eco-check" id="eco-ai-option" hidden><input name="ai_consent" type="checkbox"> Allow this craft photo to be sent to OpenAI for optional advisory scoring. Do not upload faces or private information.</label>
+<p class="eco-note">A reviewer checks your photo and final scores. Your can credits are reserved while awaiting review; rejected submissions release them.</p>
+<button type="submit" class="btn eco-btn full" id="eco-submit">Submit for review</button><p class="form-error" role="alert" id="eco-error"></p>
+</form></dialog>
+
+</body>
+</html>
